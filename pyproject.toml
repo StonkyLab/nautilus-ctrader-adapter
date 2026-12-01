@@ -4,14 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nautilus-ctrader-adapter"
-version = "0.1.0"
+version = "0.2.0"
 description = "Nautilus Trader adapter for the cTrader Open API"
 readme = "README.md"
 requires-python = ">=3.13,<3.15"   # nautilus_trader 2.0.0rc7+ needs 3.13
 dependencies = [
-    # Nautilus 2.0 release candidates come from Nautech's index:
-    #   --extra-index-url https://packages.nautechsystems.io/simple
-    "nautilus_trader==2.0.0rc9",
+    "nautilus_trader==2.0.0rc10",
     "websockets>=17",
 ]
 

@@ -4,16 +4,15 @@ Nautilus Trader adapter for the cTrader Open API.
 A [Nautilus Trader](https://github.com/nautechsystems/nautilus_trader) data and execution client for
 the [cTrader Open API](https://help.ctrader.com/open-api/): FX instruments, live quotes and BID bars,
 GTC and GTD limit orders, fills, the account balance, the reports Nautilus reconciles with at start,
-and reconnects that catch up whatever happened meanwhile. Written in Python against Nautilus Trader
-2.0.0rc9 and tested on a Fusion Markets demo account.
+and reconnects that catch up whatever happened meanwhile. Written in Python for Nautilus Trader
+2.0.0rc10; 0.1.0, for 2.0.0rc9, was tested on a Fusion Markets demo account.
 
 # Instructions
 
-Install with pip or uv. Nautilus 2.0 release candidates come from Nautech's package index:
+Install with pip or uv:
 
 ```bash
-pip install "nautilus-ctrader-adapter @ git+https://github.com/StonkyLab/nautilus-ctrader-adapter.git" \
-    --extra-index-url https://packages.nautechsystems.io/simple
+pip install "nautilus-ctrader-adapter @ git+https://github.com/StonkyLab/nautilus-ctrader-adapter.git"
 ```
 
 The credentials are a JSON file. An Open API application gives the client id and secret, and its
@@ -117,7 +116,6 @@ The last two trade: run them on a demo account that no other node trades.
 
 # Dependencies
 
-- Python 3.13 or 3.14 (nautilus_trader 2.0.0rc9 needs 3.13)
-- [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) 2.0.0rc9, from Nautech's
-  package index (`https://packages.nautechsystems.io/simple`)
+- Python 3.13 or 3.14 (nautilus_trader 2.0.0rc10 needs 3.13)
+- [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) 2.0.0rc10
 - [websockets](https://github.com/python-websockets/websockets) 17 or newer
